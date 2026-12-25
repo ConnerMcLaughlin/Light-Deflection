@@ -1,7 +1,7 @@
-The classical Newtonian deflection angle is \(\theta_{\text{Newton}} = \frac{2GM}{c^2 b}\) (\(\approx 0.875^{\prime \prime }\)), while Einstein's general relativistic deflection angle is \(\theta_{\text{GR}} = \frac{4GM}{c^2 b}\) (\($\approx$ 1.75^{\prime \prime }\)). The factor-of-2 difference arises because Newtonian gravity only accounts for time-dilation effects (gravitational pull), whereas general relativity adds an equal contribution from spatial curvature.
+The classical Newtonian deflection angle is $`\theta_{\text{Newton}} = \frac{2GM}{c^2 b}`$ ($`\approx 0.875^{\prime \prime }`$), while Einstein's general relativistic deflection angle is $`\theta_{\text{GR}} = \frac{4GM}{c^2 b}`$ ($`\approx 1.75^{\prime \prime }`$). The factor-of-2 difference arises because Newtonian gravity only accounts for time-dilation effects (gravitational pull), whereas general relativity adds an equal contribution from spatial curvature.
 1. Setup and Shared Variables
 To calculate the deflection of a photon grazing the Sun, define the key physical constants and geometry:
-• Path geometry: The light ray travels along the \(x\)-axis from \(-\infty \) to \(+\infty \), passing the Sun (mass \(M\)) at a closest-approach distance \(b\) (the impact parameter) along the \(y\)-axis.
+• Path geometry: The light ray travels along the $`x`$-axis from $`-\infty `$ to $`+\infty `$, passing the Sun (mass $`M`$) at a closest-approach distance $`b`$ (the impact parameter) along the $`y`$-axis.
 • Radial distance: At any horizontal coordinate \(x\), the distance from the Sun's center to the photon is \(r = \sqrt{x^2 + b^2}\).
 • Physical constants: Gravitational constant \(G = 6.674 \times 10^{-11}\text{ m}^3\text{kg}^{-1}\text{s}^{-2}\), solar mass \(M = 1.988 \times 10^{30}\text{ kg}\), speed of light \(c = 2.998 \times 10^8\text{ m/s}\), and solar radius \(b = R_\odot = 6.957 \times 10^8\text{ m}\).
 2. Step-by-Step Newtonian Derivation
